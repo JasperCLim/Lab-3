@@ -1,0 +1,6 @@
+.venv/
+data/
+models/
+archive (1).zip
+__pycache__/
+.ipynb_checkpoints/
